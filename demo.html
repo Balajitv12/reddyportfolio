@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.one-line {
+  width: 600px;
+  white-space: nowrap;      /* prevent text wrapping */
+  overflow: hidden;         /* hide extra text */
+  text-overflow: ellipsis;  /* add the ... */
+  display: inline-block;    /* or block */
+  border: 1px solid #ccc;   /* just to see the boundary */
+}
+</style>
+</head>
+<body>
+
+<p class="one-line" title="This is the full text that will appear when you hover">
+  This is a very long paragraph that should be cut off after 600px and show an ellipsis at the end.
+</p>
+
+</body>
+</html>
